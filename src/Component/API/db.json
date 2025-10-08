@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "HTML Tutorial",
+    "desc": "HTML (HyperText Markup Language) is used to structure web pages and link content together through hyperlinks.",
+    "img": "/images/html.webp",
+    "url": "https://www.youtube.com/watch?v=UB1O30fR-EE"
+  },
+  {
+    "id": 2,
+    "title": "CSS Tutorial",
+    "desc": "CSS (Cascading Style Sheets) controls the layout, color, and design of HTML elements.",
+    "img": "/images/css.webp",
+    "url": "https://www.youtube.com/watch?v=1Rs2ND1ryYc"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Tutorial",
+    "desc": "JavaScript is a versatile scripting language that brings interactivity and dynamic behavior to web pages.",
+    "img": "/images/js.webp",
+    "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg"
+  },
+  {
+    "id": 4,
+    "title": "React JS Tutorial",
+    "desc": "React is a JavaScript library for building modern, component-based user interfaces.",
+    "img": "/images/reactjs.webp",
+    "url": "https://www.youtube.com/watch?v=SqcY0GlETPk"
+  },
+  {
+    "id": 5,
+    "title": "C Tutorial",
+    "desc": "C is a powerful general-purpose programming language known for its efficiency and control.",
+    "img": "/images/c.webp",
+    "url": "https://www.youtube.com/watch?v=KJgsSFOSQv0"
+  },
+  {
+    "id": 6,
+    "title": "C++ Tutorial",
+    "desc": "C++ is an object-oriented programming language used for high-performance applications.",
+    "img": "/images/cpp.webp",
+    "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y"
+  },
+  {
+    "id": 7,
+    "title": "Java Tutorial",
+    "desc": "Java is a platform-independent, object-oriented programming language widely used for enterprise applications.",
+    "img": "/images/java.webp",
+    "url": "https://www.youtube.com/watch?v=UmnCZ7-9yDY"
+  },
+  {
+    "id": 8,
+    "title": "Python Tutorial",
+    "desc": "Python is a high-level, easy-to-learn language used for web, data, and AI applications.",
+    "img": "/images/python.webp",
+    "url": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+  }
+]
