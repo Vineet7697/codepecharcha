@@ -12,7 +12,7 @@
 
 /* ===== Header ===== */
 header {
-  background: #0d1117;
+  background: #6B3B2E;
   padding: 15px 8%;
   font-family: "Poppins", sans-serif;
   position: sticky;
@@ -42,7 +42,7 @@ header {
 }
 
 .logoimage span {
-  color: #58a6ff;
+  color: #fff;
   font-size: 1.4rem;
   font-weight: 600;
   letter-spacing: 1px;
@@ -56,7 +56,7 @@ header {
 }
 
 .nav a {
-  color: #c9d1d9;
+  color: #ffff;
   text-decoration: none;
   font-size: 1rem;
   font-weight: 500;
@@ -96,8 +96,6 @@ header {
   border-radius: 20px;
   border: none;
   outline: none;
-  background: #161b22;
-  color: #fff;
   font-size: 0.95rem;
   width: 180px;
   transition: all 0.3s ease;
@@ -105,7 +103,9 @@ header {
 
 .input:focus {
   width: 220px;
-  background: #1f2933;
+  background: #ffff;
+  color: black;
+  font-size: 16px;
 }
 
 .inp-search a {
@@ -147,7 +147,7 @@ header {
 
 /* footers */
 footer {
-  background: #0d1117;
+  background: #6B3B2E;
   color: #fff;
   display: flex;
   justify-content: space-around;
@@ -165,14 +165,14 @@ footer {
 
 .footer-about h1 {
   font-size: 1.8rem;
-  color: #58a6ff;
+  color: #FFD8B1;
   margin-bottom: 15px;
 }
 
 .footer-about p {
   line-height: 1.6;
   font-size: 0.95rem;
-  color: #c9d1d9;
+  color: #fff;
 }
 
 /* ===== Quick Links ===== */
@@ -183,13 +183,13 @@ footer {
 
 .footer-link h1 {
   font-size: 1.8rem;
-  color: #58a6ff;
+  color: #FFD8B1;
   margin-bottom: 15px;
 }
 
 .footer-link a {
   display: block;
-  color: #c9d1d9;
+  color: #fff;
   text-decoration: none;
   margin: 8px 0;
   transition: all 0.3s ease;
@@ -208,7 +208,7 @@ footer {
 
 .footer-connection h1 {
   font-size: 1.8rem;
-  color: #58a6ff;
+  color: #FFD8B1;
   margin-bottom: 15px;
 }
 
@@ -217,7 +217,7 @@ footer {
   align-items: center;
   gap: 8px;
   margin: 8px 0;
-  color: #c9d1d9;
+  color: #fff;
   text-decoration: none;
   font-size: 1rem;
   transition: all 0.3s ease;
@@ -230,7 +230,9 @@ footer {
 
 /* ===== Icons ===== */
 .icon1 {
-  color: #e1306c;
+  color: red;
+  background-color: #fff;
+  border-radius: 5px;
 }
 
 .icon2 {
